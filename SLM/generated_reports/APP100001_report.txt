@@ -1,0 +1,27 @@
+
+==========================================
+PERSONALIZED FINANCIAL RISK REPORT
+==========================================
+
+Applicant ID : APP100001
+
+Overall Prediction :
+MEDIUM RISK
+
+Machine Learning Result :
+Low Risk
+
+Deep Learning Result :
+High Risk
+
+Loan Purpose :
+Business
+
+Reason :
+Machine Learning and Deep Learning predictions are different.
+
+Recommendation :
+Additional document verification is recommended
+before approving the loan.
+
+==========================================
